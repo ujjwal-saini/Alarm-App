@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alarm</title>
+</head>
+<link rel="stylesheet" href="/static/alarm.css">
+
+<body>
+    <header></header>
+
+    <h1>Alarm</h1>
+    <div class="alarminput">
+        <select class="dayInput">
+            <option value="0">Sunday</option>
+            <option value="1">Monday</option>
+            <option value="2">Tuesday</option>
+            <option value="3">Wednesday</option>
+            <option value="4">Thursday</option>
+            <option value="5">Friday</option>
+            <option value="6">Saturday</option>
+        </select>
+        <input type="number" placeholder="hour" class="hourInput" min="0" max="12">
+        <input type="number" placeholder="minutes" class="minuteInput" min="0" max="59">
+        <select class="ampmInput">
+            <option value="AM">AM</option>
+            <option value="PM">PM</option>
+        </select>
+    </div>
+    <button class="setAlarmbtn">Set Alarm</button>
+    <div class="showallAlarm">
+    </div>
+
+    <script src="/static/alarm.js"></script>
+</body>
+
+</html>
